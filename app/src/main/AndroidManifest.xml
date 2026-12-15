@@ -9,10 +9,9 @@
         tools:ignore="ProtectedPermissions" />
 
     <application
-        android:allowBackup="false"
-        android:icon="@android:drawable/ic_menu_preferences"
-        android:label="Network Helper"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+    android:allowBackup="false"
+    android:label="Network Helper"
+    android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity
             android:name=".MainActivity"
