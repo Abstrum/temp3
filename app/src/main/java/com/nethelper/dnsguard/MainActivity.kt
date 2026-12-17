@@ -86,7 +86,7 @@ class MainActivity : Activity() {
         root.addView(controls)
 
         input = EditText(this).apply {
-            hint = "yourid.dns.nextdns.io"
+            hint = "Hostname"
             inputType = InputType.TYPE_TEXT_VARIATION_URI
             setSingleLine(true)
             setText(DnsEnforcer.host(this@MainActivity))
