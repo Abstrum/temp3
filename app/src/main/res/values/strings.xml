@@ -1,0 +1,3 @@
+<resources>
+    <string name="a11y_desc">Parental control tool installed by the phone owner. Keeps the Private DNS filter switched on and asks for a parent code if the Settings or uninstall screens show this app. It does not store or send any data.</string>
+</resources>
